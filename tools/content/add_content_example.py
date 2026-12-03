@@ -162,8 +162,15 @@ new_keywords = {
 # ---------------- insert ----------------
 kw_block = app[app.index('const KEYWORD_DEFS'):app.index('const IDENTITY_KEYWORDS_DATA')]
 last = app.rindex('"sinner":  "돈키호테"', 0, app.index('const SINS = '))
-close = app.index('\n    },', last) + len('\n    },')
-app = app[:close] + data_obj + app[close:]
+data_end = app.index('\n]\n;', last)   # DATA 배열 끝
+close = app.find('\n    },', last)
+if close == -1 or close > data_end:
+    # 이 수감자의 마지막 행이 DATA의 맨 끝 항목(뒤에 쉼표 없음, 예: 그레고르)이면 배열 끝에 붙인다.
+    # 그냥 '\n    },'를 찾으면 DATA 밖의 코드 속에 끼워 넣게 된다(2026-12-03 실제로 딜뽕 계산기 코드에 들어갔던 문제).
+    app = app[:data_end] + ',' + data_obj.rstrip(',') + app[data_end:]
+else:
+    close += len('\n    },')
+    app = app[:close] + data_obj + app[close:]
 app = insert_entry(app, 'IDENTITY_KEYWORDS_DATA', f'  {js(IK)}: {js(["진동", "충전"])},', '  "돈키호테|')
 app = insert_entry(app, 'IDENTITY_SKILL_PROFILE', f'  {js(IK)}: {js(profile)},', '  "돈키호테|')
 app = insert_entry(app, 'IDENTITY_SKILL_DETAIL', f'  {js(IK)}: {js(detail)},', '  "돈키호테|')

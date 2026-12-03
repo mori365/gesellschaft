@@ -173,6 +173,7 @@ const IDENTITY_BANNER_SYNCED_DATA = {
   "로쟈|N사 중간 망치": "images/banners_synced/147.webp",
   "이상|검계 살수": "images/banners_synced/148.webp",
   "이상|남부 세븐 협회 6과": "images/banners_synced/149.webp",
+  "이상|오트쿠튀르::르누아르 B3F 건조장": "images/banners_synced/184.webp",
   "파우스트|W사 2등급 정리 요원": "images/banners_synced/150.webp",
   "파우스트|살아남은 로보토미 직원": "images/banners_synced/151.webp",
   "돈키호테|W사 3등급 정리 요원": "images/banners_synced/152.webp",
@@ -207,6 +208,7 @@ const IDENTITY_BANNER_SYNCED_DATA = {
   "오티스|쐐기 사무소 대표": "images/banners_synced/183.webp",
   "그레고르|G사 일등대리": "images/banners_synced/172.webp",
   "그레고르|남부 리우 협회 6과": "images/banners_synced/173.webp",
+  "그레고르|오트쿠튀르::르루주 B2F 타래둥지": "images/banners_synced/185.webp",
 };
 
 const IDENTITY_BANNER_NORMAL_DATA = {
@@ -360,6 +362,7 @@ const IDENTITY_BANNER_NORMAL_DATA = {
   "이상|검계 살수": "images/banners_normal/148.webp",
   "이상|남부 세븐 협회 6과": "images/banners_normal/149.webp",
   "이상|LCB 수감자": "images/banners_normal/150.webp",
+  "이상|오트쿠튀르::르누아르 B3F 건조장": "images/banners_normal/196.webp",
   "파우스트|W사 2등급 정리 요원": "images/banners_normal/151.webp",
   "파우스트|살아남은 로보토미 직원": "images/banners_normal/152.webp",
   "파우스트|LCB 수감자": "images/banners_normal/153.webp",
@@ -405,6 +408,7 @@ const IDENTITY_BANNER_NORMAL_DATA = {
   "그레고르|G사 일등대리": "images/banners_normal/183.webp",
   "그레고르|남부 리우 협회 6과": "images/banners_normal/184.webp",
   "그레고르|LCB 수감자": "images/banners_normal/185.webp",
+  "그레고르|오트쿠튀르::르루주 B2F 타래둥지": "images/banners_normal/197.webp",
 };
 
 const KEYWORD_ICON_DATA = {
@@ -761,6 +765,7 @@ const IDENTITY_SKILL_ICON_DATA = {
   "그레고르|장미스패너 공방 해결사": {skill1:"images/ui/skill_icons/icon_0105.webp",skill2:"images/ui/skill_icons/icon_0106.webp",skill3:"images/ui/skill_icons/icon_0107.webp",def:"images/ui/skill_icons/icon_0108.webp"},
   "그레고르|흑수 - 사": {skill1:"images/ui/skill_icons/icon_0109.webp",skill2:"images/ui/skill_icons/icon_0110.webp",skill3:"images/ui/skill_icons/icon_0111.webp",def:"images/ui/skill_icons/icon_0112.webp"},
   "그레고르|흑운회 부조장": {skill1:"images/ui/skill_icons/icon_0113.webp",skill2:"images/ui/skill_icons/icon_0114.webp",skill3:"images/ui/skill_icons/icon_0115.webp",def:"images/ui/skill_icons/icon_0116.webp"},
+  "그레고르|오트쿠튀르::르루주 B2F 타래둥지": {skill1:"images/ui/skill_icons/icon_1119.webp",skill2:"images/ui/skill_icons/icon_1120.webp",skill3:"images/ui/skill_icons/icon_1121.webp",def:"images/ui/skill_icons/icon_1122.webp"},
   "돈키호테|LCB 수감자": {skill1:"images/ui/skill_icons/icon_0117.webp",skill2:"images/ui/skill_icons/icon_0118.webp",skill3:"images/ui/skill_icons/icon_0119.webp",def:"images/ui/skill_icons/icon_0120.webp"},
   "돈키호테|N사 중간 망치": {skill1:"images/ui/skill_icons/icon_0121.webp",skill2:"images/ui/skill_icons/icon_0122.webp",skill3:"images/ui/skill_icons/icon_0123.webp",def:"images/ui/skill_icons/icon_0124.webp"},
   "돈키호테|T사 3등급 징수직 직원": {skill1:"images/ui/skill_icons/icon_0125.webp",skill2:"images/ui/skill_icons/icon_0126.webp",skill3:"images/ui/skill_icons/icon_0127.webp",def:"images/ui/skill_icons/icon_0128.webp"},
@@ -861,6 +866,7 @@ const IDENTITY_SKILL_ICON_DATA = {
   "이상|LCE E.G.O::초롱": {skill1:"images/ui/skill_icons/icon_0477.webp",skill2:"images/ui/skill_icons/icon_0478.webp",skill3:"images/ui/skill_icons/icon_0479.webp",def:"images/ui/skill_icons/icon_0480.webp"},
   "이상|개화 E.G.O::동백": {skill1:"images/ui/skill_icons/icon_0481.webp",skill2:"images/ui/skill_icons/icon_0482.webp",skill3:"images/ui/skill_icons/icon_0483.webp",def:"images/ui/skill_icons/icon_0484.webp"},
   "이상|약지 점묘파 스튜던트": {skill1:"images/ui/skill_icons/icon_0485.webp",skill2:"images/ui/skill_icons/icon_0486.webp",skill3:"images/ui/skill_icons/icon_0487.webp",def:"images/ui/skill_icons/icon_0488.webp"},
+  "이상|오트쿠튀르::르누아르 B3F 건조장": {skill1:"images/ui/skill_icons/icon_1114.webp",skill2:"images/ui/skill_icons/icon_1115.webp",skill3:"images/ui/skill_icons/icon_1116.webp",def:"images/ui/skill_icons/icon_1117.webp"},
   "이스마엘|LCB 수감자": {skill1:"images/ui/skill_icons/icon_0489.webp",skill2:"images/ui/skill_icons/icon_0490.webp",skill3:"images/ui/skill_icons/icon_0491.webp",def:"images/ui/skill_icons/icon_0492.webp"},
   "이스마엘|LCCB 대리": {skill1:"images/ui/skill_icons/icon_0493.webp",skill2:"images/ui/skill_icons/icon_0494.webp",skill3:"images/ui/skill_icons/icon_0495.webp",def:"images/ui/skill_icons/icon_0496.webp"},
   "이스마엘|LCD 현장추리팀": {skill1:"images/ui/skill_icons/icon_0497.webp",skill2:"images/ui/skill_icons/icon_0498.webp",skill3:"images/ui/skill_icons/icon_0499.webp",def:"images/ui/skill_icons/icon_0500.webp"},
@@ -933,6 +939,7 @@ const IDENTITY_SPECIAL_SKILL_ICON_DATA = {
   "그레고르|LCE E.G.O::AEDD": {"출력 최대 - 초고압 전류 방전":"images/ui/skill_icons/icon_0826.webp"},
   "그레고르|밤의 송곳 카피타노": {"메르체":"images/ui/skill_icons/icon_0824.webp","밤의 송곳":"images/ui/skill_icons/icon_0825.webp"},
   "그레고르|새벽 사무소 대표": {"새벽녘":"images/ui/skill_icons/icon_0827.webp","아지랑이":"images/ui/skill_icons/icon_0828.webp"},
+  "그레고르|오트쿠튀르::르루주 B2F 타래둥지": {"매듭 짓기":"images/ui/skill_icons/icon_1123.webp","자아내기":"images/ui/skill_icons/icon_1124.webp"},
   "돈키호테|검지 대행자 - 개화 E.G.O::대행": {"이 손으로 대신…":"images/ui/skill_icons/icon_0764.webp","대행: 새기기":"images/ui/skill_icons/icon_0765.webp","대행: 말살":"images/ui/skill_icons/icon_0766.webp","강제 해금":"images/ui/skill_icons/icon_0767.webp"},
   "돈키호테|라만차랜드 실장": {"아류 산초 경혈 6식 - 채찍":"images/ui/skill_icons/icon_0757.webp","아류 산초 경혈 8식 - 갈라지도록":"images/ui/skill_icons/icon_0758.webp","산초류 경혈 오의 - 라 샹그레":"images/ui/skill_icons/icon_0759.webp","아류 산초 경혈 15식 - 피날레 준비":"images/ui/skill_icons/icon_0760.webp"},
   "돈키호테|로보토미 E.G.O::사랑과 증오의 이름으로": {"악당은... 어디있어....?":"images/ui/skill_icons/icon_0761.webp","내 머릿속에서 나가줘...":"images/ui/skill_icons/icon_0762.webp","리버스드 비트 / 리버스드 아르카나 슬레이브":"images/ui/skill_icons/icon_0763.webp"},
@@ -964,6 +971,7 @@ const IDENTITY_SPECIAL_SKILL_ICON_DATA = {
   "이스마엘|오트쿠튀르::르루주 부티크": {"목소리에 따라 기꺼이 나의 안으로":"images/ui/skill_icons/icon_1048.webp"},
   "이상|거미집 검지 아비": {"Furioso-Replica":"images/ui/skill_icons/icon_0054.webp"},
   "이상|흑수 - 오 필두": {"흑풍마각월참 [黑風馬脚月斬]":"images/ui/skill_icons/icon_0053.webp"},
+  "이상|오트쿠튀르::르누아르 B3F 건조장": {"퍼니싱 버니싱 피니싱":"images/ui/skill_icons/icon_1118.webp"},
   "이스마엘|LCD 현장추리팀": {"골단":"images/ui/skill_icons/icon_0800.webp","상전 청린화":"images/ui/skill_icons/icon_0801.webp","형세 읽기":"images/ui/skill_icons/icon_0802.webp"},
   "이스마엘|가주 후보": {"적격 - 시[始]":"images/ui/skill_icons/icon_0798.webp"},
   "이스마엘|정사무소 대표": {"코오쟌 [光斬]":"images/ui/skill_icons/icon_0799.webp"},
@@ -1264,6 +1272,7 @@ const IDENTITY_PORTRAIT_SYNCED_DATA = {
   "로쟈|N사 중간 망치": "images/portraits_synced/147.webp",
   "이상|검계 살수": "images/portraits_synced/148.webp",
   "이상|남부 세븐 협회 6과": "images/portraits_synced/149.webp",
+  "이상|오트쿠튀르::르누아르 B3F 건조장": "images/portraits_synced/184.webp",
   "파우스트|W사 2등급 정리 요원": "images/portraits_synced/150.webp",
   "파우스트|살아남은 로보토미 직원": "images/portraits_synced/151.webp",
   "돈키호테|W사 3등급 정리 요원": "images/portraits_synced/152.webp",
@@ -1298,6 +1307,7 @@ const IDENTITY_PORTRAIT_SYNCED_DATA = {
   "오티스|쐐기 사무소 대표": "images/portraits_synced/183.webp",
   "그레고르|G사 일등대리": "images/portraits_synced/172.webp",
   "그레고르|남부 리우 협회 6과": "images/portraits_synced/173.webp",
+  "그레고르|오트쿠튀르::르루주 B2F 타래둥지": "images/portraits_synced/185.webp",
 };
 
 const IDENTITY_PORTRAIT_NORMAL_DATA = {
@@ -1451,6 +1461,7 @@ const IDENTITY_PORTRAIT_NORMAL_DATA = {
   "이상|검계 살수": "images/portraits_normal/148.webp",
   "이상|남부 세븐 협회 6과": "images/portraits_normal/149.webp",
   "이상|LCB 수감자": "images/portraits_normal/150.webp",
+  "이상|오트쿠튀르::르누아르 B3F 건조장": "images/portraits_normal/196.webp",
   "파우스트|W사 2등급 정리 요원": "images/portraits_normal/151.webp",
   "파우스트|살아남은 로보토미 직원": "images/portraits_normal/152.webp",
   "파우스트|LCB 수감자": "images/portraits_normal/153.webp",
@@ -1496,6 +1507,7 @@ const IDENTITY_PORTRAIT_NORMAL_DATA = {
   "그레고르|G사 일등대리": "images/portraits_normal/183.webp",
   "그레고르|남부 리우 협회 6과": "images/portraits_normal/184.webp",
   "그레고르|LCB 수감자": "images/portraits_normal/185.webp",
+  "그레고르|오트쿠튀르::르루주 B2F 타래둥지": "images/portraits_normal/197.webp",
 };
 
 // wiki.gg 원본 크롭 없는 풀 일러스트(동기화 전). 라이트박스 전용. 12명 전원.
@@ -1517,6 +1529,7 @@ const IDENTITY_PORTRAIT_FULL_NORMAL_DATA = {
   "이상|검계 살수": "images/portraits_full/148.webp",
   "이상|남부 세븐 협회 6과": "images/portraits_full/149.webp",
   "이상|LCB 수감자": "images/portraits_full/150.webp",
+  "이상|오트쿠튀르::르누아르 B3F 건조장": "images/portraits_full/196.webp",
   "그레고르|G사 일등대리": "images/portraits_full/183.webp",
   "그레고르|LCB 수감자": "images/portraits_full/185.webp",
   "그레고르|남부 리우 협회 6과": "images/portraits_full/184.webp",
@@ -1678,6 +1691,7 @@ const IDENTITY_PORTRAIT_FULL_NORMAL_DATA = {
   "히스클리프|흑운회 와카슈": "images/portraits_full/56.webp",
   "그레고르|LCE E.G.O::AEDD": "images/portraits_full/16.webp",
   "그레고르|로보토미 E.G.O::램프": "images/portraits_full/21.webp",
+  "그레고르|오트쿠튀르::르루주 B2F 타래둥지": "images/portraits_full/197.webp",
   "돈키호테|검지 대행자 - 개화 E.G.O::대행": "images/portraits_full/23.webp",
   "돈키호테|로보토미 E.G.O::사랑과 증오의 이름으로": "images/portraits_full/40.webp",
   "돈키호테|로보토미 E.G.O::초롱": "images/portraits_full/102.webp",
@@ -1715,6 +1729,7 @@ const IDENTITY_PORTRAIT_FULL_SYNCED_DATA = {
   "이상|개화 E.G.O::동백": "images/portraits_full_synced/132.webp",
   "이상|검계 살수": "images/portraits_full_synced/148.webp",
   "이상|남부 세븐 협회 6과": "images/portraits_full_synced/149.webp",
+  "이상|오트쿠튀르::르누아르 B3F 건조장": "images/portraits_full_synced/195.webp",
   "그레고르|G사 일등대리": "images/portraits_full_synced/183.webp",
   "그레고르|남부 리우 협회 6과": "images/portraits_full_synced/184.webp",
   "그레고르|남부 츠바이 협회 4과": "images/portraits_full_synced/123.webp",
@@ -1864,6 +1879,7 @@ const IDENTITY_PORTRAIT_FULL_SYNCED_DATA = {
   "히스클리프|흑운회 와카슈": "images/portraits_full_synced/56.webp",
   "그레고르|LCE E.G.O::AEDD": "images/portraits_full_synced/16.webp",
   "그레고르|로보토미 E.G.O::램프": "images/portraits_full_synced/21.webp",
+  "그레고르|오트쿠튀르::르루주 B2F 타래둥지": "images/portraits_full_synced/196.webp",
   "돈키호테|검지 대행자 - 개화 E.G.O::대행": "images/portraits_full_synced/23.webp",
   "돈키호테|로보토미 E.G.O::사랑과 증오의 이름으로": "images/portraits_full_synced/40.webp",
   "돈키호테|로보토미 E.G.O::초롱": "images/portraits_full_synced/102.webp",

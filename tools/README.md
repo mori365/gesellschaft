@@ -45,6 +45,17 @@ python tools/gamedata/emit_js.py        # sync_data.js 재생성 (동기화·해
 python tools/gamedata/reorder_egos.py   # E.G.O 정렬: 수감자 → 등급 → 출시 순
 ```
 
+#### 나무위키를 쓸 수 없을 때 (공식 텍스트)
+2026-12부터 나무위키가 이 PC에서도 Cloudflare 봇 확인(HTTP 403)으로 막혔습니다. 우회하지 말고 게임 공식 한국어 텍스트를 씁니다.
+```
+python tools/gamedata/fetch_static.py && python tools/gamedata/fetch_yeonsim.py   # 게임 데이터 (OpenLethe 먼저, 연심으로 빈 항목 보충)
+python -c "import sys; sys.path.insert(0,'tools/gamedata'); import official_text as T; print(T.fetch_kr())"   # 공식 한국어 텍스트·태그·키워드 이름표 받기
+python tools/gamedata/official_text.py 10117   # 인격 하나의 스킬·패시브 공식 텍스트를 사이트 형식으로 변환해 확인
+```
+- 그림은 연심 저장소 `static/images/personality/<수감자 번호>/<id>_normal.webp`(기본)·`_gacksung.webp`(동기화, 960x540), 스킬 아이콘은 `static/images/skill/skill_icon/<스킬 id>.webp`(수비는 `_4`가 4동기화판, 128x128).
+- 실제 사례: `tools/_work/add_couture_ys_gr.py`(2026-12-03, B3F 건조장 이상·B2F 타래둥지 그레고르). 특수 스킬의 붙는 자리(attachTo)·참조 문구는 직접 정합니다.
+- 공식 키워드 설명 중 모든 인격에 나오는 일반 키워드(진동 폭발, 공격 레벨 증가 등)는 사이트 설명 목록에 넣지 않습니다.
+
 ### 적 (새 장)
 ```
 python tools/namu/build_enemy_chapter.py --dry "Limbus Company/전투/11장=11장"   # 정리 결과 확인
