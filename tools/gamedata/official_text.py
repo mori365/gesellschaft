@@ -59,7 +59,9 @@ def convert(text):
         if k in tags: return tags[k]
         if k in kws: return kws[k].get('name') or k
         unknown.add(k); return m.group(0)
-    t = re.sub(r'<[^>]+>', '', text)
+    # 서식 태그만 지운다. 소속 이름은 '<흑수 - 사> 소속'처럼 꺾쇠로 감싸 오므로 꺾쇠만 떼고 남긴다
+    t = re.sub(r'</?(?:style|color|noparse|link|sprite|size|b|i|u|font|material|align|mark|indent)\b[^>]*>', '', text)
+    t = re.sub(r'<([^<>]+)>', r'\1', t)
     t = re.sub(r'\[([A-Za-z0-9_]+)\]', rep, t)
     t = t.replace('‘', "'").replace('’', "'")
     t = re.sub(r'\s*\n\s*', ' ', t)

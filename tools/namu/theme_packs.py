@@ -184,7 +184,7 @@ def main():
                 mb.pop('portrait', None)
 
     # 등장 적: 게임 데이터 테마 이름(desc)과 맞춰 붙임. 보스는 전투별 목록, 나머지는 이름 합집합
-    unmatched = []
+    unmatched = []; added_game_only = []
     if md_enemies.available():
         game = md_enemies.theme_enemies()
         rev_alias = {norm(v): norm(k) for k, v in alias.items()}
@@ -199,6 +199,18 @@ def main():
                 else: en[key] = list(dict.fromkeys(n for battle in e[key] for n in battle))
             p['enemies'] = en
         unmatched = [e['name'] for k, e in game.items() if k not in used]
+        # 게임 데이터에만 있는 새 테마(나무위키 표·기프트 '한정' 문구에 아직 없음)도 '정보 미작성'으로 넣는다.
+        # 전용 기프트는 게임 테마 데이터의 specificEgoGiftPool(사이트에 있는 기프트만)
+        pools = md_enemies.theme_gift_pools()
+        kr_gift = md_enemies.gift_names()
+        for gname in unmatched:
+            e = game[norm(gname)]
+            en = {key: (e[key] if key == 'boss' else list(dict.fromkeys(n for battle in e[key] for n in battle))) for _, key in md_enemies.POOLS}
+            excl = [{'name': kr_gift[i], 'hardOnly': False} for i in pools.get(norm(gname), []) if kr_gift.get(i) in {g['name'] for g in gifts}]
+            packs.append({'name': gname, 'category': '정보 미작성', 'season': None, 'info': None, 'normalFloors': None, 'hardFloors': None,
+                          'floorLength': None, 'bosses': [], 'groups': [], 'allNormalGifts': False, 'exclusive': excl, 'extraGifts': [], 'giftKinds': [],
+                          'reward': None, 'enemies': en})
+        added_game_only = unmatched; unmatched = []
         # 테마팩 그림: tools/gamedata/theme_pack_images.py 로 받아 둔 images/theme_packs/<packSpriteId>.webp
         sprites = md_enemies.theme_sprites()
         for p in packs:
@@ -231,6 +243,7 @@ def main():
     noe = [p['name'] for p in packs if not p.get('enemies')]
     if noe: print('게임 데이터와 이름이 안 맞는 테마:', noe)
     if unmatched: print('사이트에 없는 게임 데이터 테마:', unmatched)
+    if md_enemies.available() and added_game_only: print('게임 데이터에만 있어 정보 미작성으로 넣은 테마:', added_game_only)
     fixed = set(json.load(open(md_enemies.KR_SNAPSHOT, encoding='utf-8')).get('fromEnglish', {}).values())
     eng = sorted({n for p in packs for v in (p.get('enemies') or {}).values() for x in v for n in (x if isinstance(x, list) else [x])
                   if n not in fixed and not re.search(r'[가-힣]', n) and re.search(r'[A-Za-z]{3}', n)})

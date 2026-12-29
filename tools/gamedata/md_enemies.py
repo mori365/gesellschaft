@@ -30,6 +30,10 @@ def available():
 def theme_names():
     """테마 id → 화면 이름 (한국어 사본 우선, 없으면 영어)"""
     names = {int(k): v for k, v in _load(KR_THEMES)['names'].items()}
+    # 현재 공식 한국어 이름(연심 저장소 사본, fetch_yeonsim.py가 loc에 받음): 사본에 없는 새 테마를 채운다
+    for f in glob.glob(os.path.join(paths.GAMEDATA, 'loc', 'KR_MirrorDungeonTheme*.json')):
+        for x in _load(f).get('dataList', []):
+            if x.get('name'): names.setdefault(int(x['id']), x['name'])
     for f in glob.glob(os.path.join(paths.GAMEDATA, 'loc_en', 'EN_MirrorDungeonTheme*.json')):
         for x in _load(f).get('dataList', []):
             if x.get('name'): names.setdefault(int(x['id']), x['name'])
@@ -43,6 +47,28 @@ def theme_sprites():
         name = (names.get(t['id']) or t.get('desc') or '').strip()
         sprite = (t.get('uiConfigs') or {}).get('packSpriteId')
         if name and sprite: out.setdefault(norm(name), sprite)
+    return out
+
+def theme_gift_pools():
+    """{norm(테마 이름): [전용 기프트 id]} — specificEgoGiftPool. 연심 판(theme-floor-ys, official_gifts.py가 받음)도 합친다."""
+    names = theme_names(); out = {}
+    rows = _list('mirrordungeon-theme-floor')
+    for f in glob.glob(os.path.join(paths.GAMEDATA, 'theme-floor-ys', '*.json')):
+        rows += _load(f).get('list', [])
+    for t in rows:
+        name = names.get(t['id'])
+        if not name: continue
+        lst = out.setdefault(norm(name), [])
+        for i in t.get('specificEgoGiftPool') or []:
+            if i not in lst: lst.append(i)
+    return out
+
+def gift_names():
+    """기프트 id → 한국어 이름 (loc/KR_EGOgift_*.json)"""
+    out = {}
+    for f in glob.glob(os.path.join(paths.GAMEDATA, 'loc', 'KR_EGOgift_*.json')):
+        for x in _load(f).get('dataList', []):
+            if x.get('name'): out.setdefault(int(x['id']), x['name'])
     return out
 
 def theme_events():

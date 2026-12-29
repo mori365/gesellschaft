@@ -3,7 +3,7 @@ OpenLethe(fetch_static.py)가 게임 업데이트를 늦게 따라올 때 쓴다
 
     python tools/gamedata/fetch_yeonsim.py          # 인격·E.G.O·스킬·패시브 + 한국어 이름(인격·E.G.O·기프트)
 
-- 연심 경로 → 로컬 폴더: data/personality/info → personality, data/personality/skill → skill,
+- 연심 경로 → 로컬 폴더: data/personality/info → personality, data/personality/skill → skill, data/floor_data → mirrordungeon-theme-floor(테마),
   data/personality/passive → passive·personality-passive, data/egoskill → ego(ego-N)·skill(ego-skill-N),
   data/lang/kr/**/KR_Personalities·KR_Egos·KR_EGOgift_* → loc
 - 게임 데이터 파일은 덮어쓰지 않고 로컬(OpenLethe)에 없는 항목만 더한다. 한국어 이름(loc)은 연심 판으로 바꾼다.
@@ -15,7 +15,7 @@ import paths
 
 REPO = 'yeon-sim/yeon-sim.github.io'
 BRANCH = 'master'
-LOC_PREFIXES = ('KR_Personalities', 'KR_Egos', 'KR_EGOgift_MirrorDungeon', 'KR_EGOgift_walpu')
+LOC_PREFIXES = ('KR_Personalities', 'KR_Egos', 'KR_EGOgift_MirrorDungeon', 'KR_EGOgift_walpu', 'KR_MirrorDungeonTheme')
 
 def local_dir(path):
     """연심 저장소 경로 → 로컬 하위 폴더 (대상이 아니면 None)"""
@@ -29,7 +29,9 @@ def local_dir(path):
     if d == 'data/egoskill':
         if name.startswith('ego-skill-'): return 'skill'
         if name.startswith('ego-'): return 'ego'
+    if d == 'data/floor_data' and name.startswith('mirrordungeon-theme-floor-'): return 'mirrordungeon-theme-floor'
     if d.startswith('data/lang/kr') and name.startswith(LOC_PREFIXES): return 'loc'
+    if d.startswith('data/lang/en') and name.startswith('EN_EGOgift'): return 'loc_en'
     return None
 
 def get(url):
